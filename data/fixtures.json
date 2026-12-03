@@ -1,48 +1,15 @@
 {
-  "generated_at": "2026-12-02T18:00:25.297926+00:00",
+  "generated_at": "2026-12-03T21:59:25.840782+00:00",
   "source": "football-data.org",
   "dates": [
-    "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
   ],
   "competitions": [
     "WC",
     "PL",
     "CL"
   ],
-  "count": 1,
-  "fixtures": [
-    {
-      "id": 560662,
-      "date": "2026-12-03T20:00:00Z",
-      "status": "NS",
-      "status_text": "TIMED",
-      "matchday": 13,
-      "stage": "REGULAR_SEASON",
-      "group": null,
-      "venue": null,
-      "league": {
-        "code": "PL",
-        "name": "Premier League",
-        "country": "",
-        "season": "2026"
-      },
-      "home": {
-        "id": 73,
-        "name": "Tottenham Hotspur FC",
-        "tla": "TOT",
-        "logo": "https://crests.football-data.org/73.png"
-      },
-      "away": {
-        "id": 63,
-        "name": "Fulham FC",
-        "tla": "FUL",
-        "logo": "https://crests.football-data.org/63.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      }
-    }
-  ]
+  "count": 0,
+  "fixtures": []
 }
