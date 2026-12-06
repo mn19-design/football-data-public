@@ -1,0 +1,93 @@
+{
+  "fixture_id": 560672,
+  "date": "2026-12-06T16:30:00Z",
+  "status": "NS",
+  "venue": null,
+  "league": {
+    "code": "PL",
+    "name": "Premier League",
+    "country": "",
+    "season": "2026"
+  },
+  "home": {
+    "id": 73,
+    "name": "Tottenham Hotspur FC",
+    "tla": "TOT",
+    "logo": "https://crests.football-data.org/73.png",
+    "form": [
+      "W",
+      "L",
+      "W",
+      "W",
+      "D"
+    ],
+    "restDays": 3,
+    "players": [],
+    "lineup_confirmed": false
+  },
+  "away": {
+    "id": 57,
+    "name": "Arsenal FC",
+    "tla": "ARS",
+    "logo": "https://crests.football-data.org/57.png",
+    "form": [
+      "W",
+      "D",
+      "D",
+      "D",
+      "D"
+    ],
+    "restDays": 4,
+    "players": [],
+    "lineup_confirmed": false
+  },
+  "h2h": {
+    "w": 0,
+    "d": 5,
+    "l": 0,
+    "last5": [
+      {
+        "date": "2026-02-22",
+        "home": "Tottenham Hotspur FC",
+        "away": "Arsenal FC",
+        "score": "1-4",
+        "result": "L"
+      },
+      {
+        "date": "2025-11-23",
+        "home": "Arsenal FC",
+        "away": "Tottenham Hotspur FC",
+        "score": "4-1",
+        "result": "L"
+      },
+      {
+        "date": "2025-01-15",
+        "home": "Arsenal FC",
+        "away": "Tottenham Hotspur FC",
+        "score": "2-1",
+        "result": "L"
+      },
+      {
+        "date": "2024-09-15",
+        "home": "Tottenham Hotspur FC",
+        "away": "Arsenal FC",
+        "score": "0-1",
+        "result": "L"
+      },
+      {
+        "date": "2024-04-28",
+        "home": "Tottenham Hotspur FC",
+        "away": "Arsenal FC",
+        "score": "2-3",
+        "result": "L"
+      }
+    ]
+  },
+  "weather": "clear",
+  "generated_at": "2026-12-06T03:42:08.644225+00:00",
+  "data_notes": {
+    "injuries": "PL：FPL 官方 API；其他聯賽：無免費來源",
+    "lineup": "免費方案不含陣容資料",
+    "attrs": "球員六維為預設值，待 FIFA CSV 匯入後覆蓋"
+  }
+}
