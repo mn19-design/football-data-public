@@ -1,0 +1,72 @@
+{
+  "fixture_id": 575280,
+  "date": "2026-12-09T20:00:00Z",
+  "status": "NS",
+  "venue": null,
+  "league": {
+    "code": "CL",
+    "name": "UEFA Champions League",
+    "country": "",
+    "season": "2026"
+  },
+  "home": {
+    "id": 57,
+    "name": "Arsenal FC",
+    "tla": "ARS",
+    "logo": "https://crests.football-data.org/57.png",
+    "form": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "D"
+    ],
+    "restDays": 3,
+    "players": [],
+    "lineup_confirmed": false
+  },
+  "away": {
+    "id": 86,
+    "name": "Real Madrid CF",
+    "tla": "RMA",
+    "logo": "https://crests.football-data.org/86.png",
+    "form": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "D"
+    ],
+    "restDays": 3,
+    "players": [],
+    "lineup_confirmed": false
+  },
+  "h2h": {
+    "w": 0,
+    "d": 4,
+    "l": 0,
+    "last5": [
+      {
+        "date": "2025-04-16",
+        "home": "Real Madrid CF",
+        "away": "Arsenal FC",
+        "score": "1-2",
+        "result": "W"
+      },
+      {
+        "date": "2025-04-08",
+        "home": "Arsenal FC",
+        "away": "Real Madrid CF",
+        "score": "3-0",
+        "result": "W"
+      }
+    ]
+  },
+  "weather": "clear",
+  "generated_at": "2026-12-09T07:29:38.845375+00:00",
+  "data_notes": {
+    "injuries": "PL：FPL 官方 API；其他聯賽：無免費來源",
+    "lineup": "免費方案不含陣容資料",
+    "attrs": "球員六維為預設值，待 FIFA CSV 匯入後覆蓋"
+  }
+}

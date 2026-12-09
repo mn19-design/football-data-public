@@ -1,0 +1,72 @@
+{
+  "fixture_id": 575295,
+  "date": "2026-12-09T20:00:00Z",
+  "status": "NS",
+  "venue": null,
+  "league": {
+    "code": "CL",
+    "name": "UEFA Champions League",
+    "country": "",
+    "season": "2026"
+  },
+  "home": {
+    "id": 64,
+    "name": "Liverpool FC",
+    "tla": "LIV",
+    "logo": "https://crests.football-data.org/64.png",
+    "form": [
+      "W",
+      "W",
+      "D",
+      "W",
+      "L"
+    ],
+    "restDays": 4,
+    "players": [],
+    "lineup_confirmed": false
+  },
+  "away": {
+    "id": 503,
+    "name": "FC Porto",
+    "tla": "FCP",
+    "logo": "https://crests.football-data.org/503.png",
+    "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "D"
+    ],
+    "restDays": 4,
+    "players": [],
+    "lineup_confirmed": false
+  },
+  "h2h": {
+    "w": 0,
+    "d": 5,
+    "l": 0,
+    "last5": [
+      {
+        "date": "2021-11-24",
+        "home": "Liverpool FC",
+        "away": "FC Porto",
+        "score": "2-0",
+        "result": "W"
+      },
+      {
+        "date": "2021-09-28",
+        "home": "FC Porto",
+        "away": "Liverpool FC",
+        "score": "1-5",
+        "result": "W"
+      }
+    ]
+  },
+  "weather": "clear",
+  "generated_at": "2026-12-09T07:29:38.845375+00:00",
+  "data_notes": {
+    "injuries": "PL：FPL 官方 API；其他聯賽：無免費來源",
+    "lineup": "免費方案不含陣容資料",
+    "attrs": "球員六維為預設值，待 FIFA CSV 匯入後覆蓋"
+  }
+}
