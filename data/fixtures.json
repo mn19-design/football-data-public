@@ -1,15 +1,144 @@
 {
-  "generated_at": "2026-12-11T11:55:32.980433+00:00",
+  "generated_at": "2026-12-12T12:10:56.921129+00:00",
   "source": "football-data.org",
   "dates": [
-    "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
   ],
   "competitions": [
     "WC",
     "PL",
     "CL"
   ],
-  "count": 0,
-  "fixtures": []
+  "count": 4,
+  "fixtures": [
+    {
+      "id": 560686,
+      "date": "2026-12-12T15:00:00Z",
+      "status": "NS",
+      "status_text": "TIMED",
+      "matchday": 15,
+      "stage": "REGULAR_SEASON",
+      "group": null,
+      "venue": null,
+      "league": {
+        "code": "PL",
+        "name": "Premier League",
+        "country": "",
+        "season": "2026"
+      },
+      "home": {
+        "id": 349,
+        "name": "Ipswich Town FC",
+        "tla": "IPS",
+        "logo": "https://crests.football-data.org/349.png"
+      },
+      "away": {
+        "id": 67,
+        "name": "Newcastle United FC",
+        "tla": "NEW",
+        "logo": "https://crests.football-data.org/67.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 560690,
+      "date": "2026-12-12T15:00:00Z",
+      "status": "NS",
+      "status_text": "TIMED",
+      "matchday": 15,
+      "stage": "REGULAR_SEASON",
+      "group": null,
+      "venue": null,
+      "league": {
+        "code": "PL",
+        "name": "Premier League",
+        "country": "",
+        "season": "2026"
+      },
+      "home": {
+        "id": 64,
+        "name": "Liverpool FC",
+        "tla": "LIV",
+        "logo": "https://crests.football-data.org/64.png"
+      },
+      "away": {
+        "id": 341,
+        "name": "Leeds United FC",
+        "tla": "LEE",
+        "logo": "https://crests.football-data.org/341.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 560691,
+      "date": "2026-12-12T15:00:00Z",
+      "status": "NS",
+      "status_text": "TIMED",
+      "matchday": 15,
+      "stage": "REGULAR_SEASON",
+      "group": null,
+      "venue": null,
+      "league": {
+        "code": "PL",
+        "name": "Premier League",
+        "country": "",
+        "season": "2026"
+      },
+      "home": {
+        "id": 63,
+        "name": "Fulham FC",
+        "tla": "FUL",
+        "logo": "https://crests.football-data.org/63.png"
+      },
+      "away": {
+        "id": 402,
+        "name": "Brentford FC",
+        "tla": "BRE",
+        "logo": "https://crests.football-data.org/402.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 560689,
+      "date": "2026-12-12T17:30:00Z",
+      "status": "NS",
+      "status_text": "TIMED",
+      "matchday": 15,
+      "stage": "REGULAR_SEASON",
+      "group": null,
+      "venue": null,
+      "league": {
+        "code": "PL",
+        "name": "Premier League",
+        "country": "",
+        "season": "2026"
+      },
+      "home": {
+        "id": 65,
+        "name": "Manchester City FC",
+        "tla": "MCI",
+        "logo": "https://crests.football-data.org/65.png"
+      },
+      "away": {
+        "id": 61,
+        "name": "Chelsea FC",
+        "tla": "CHE",
+        "logo": "https://crests.football-data.org/61.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    }
+  ]
 }
