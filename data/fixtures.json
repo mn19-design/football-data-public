@@ -1,48 +1,15 @@
 {
-  "generated_at": "2026-12-14T10:30:03.882295+00:00",
+  "generated_at": "2026-12-15T16:25:05.179908+00:00",
   "source": "football-data.org",
   "dates": [
-    "2026-12-14",
-    "2026-12-15"
+    "2026-12-16",
+    "2026-12-17"
   ],
   "competitions": [
     "WC",
     "PL",
     "CL"
   ],
-  "count": 1,
-  "fixtures": [
-    {
-      "id": 560684,
-      "date": "2026-12-14T20:00:00Z",
-      "status": "NS",
-      "status_text": "TIMED",
-      "matchday": 15,
-      "stage": "REGULAR_SEASON",
-      "group": null,
-      "venue": null,
-      "league": {
-        "code": "PL",
-        "name": "Premier League",
-        "country": "",
-        "season": "2026"
-      },
-      "home": {
-        "id": 322,
-        "name": "Hull City AFC",
-        "tla": "HUL",
-        "logo": "https://crests.football-data.org/322.png"
-      },
-      "away": {
-        "id": 73,
-        "name": "Tottenham Hotspur FC",
-        "tla": "TOT",
-        "logo": "https://crests.football-data.org/73.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      }
-    }
-  ]
+  "count": 0,
+  "fixtures": []
 }
