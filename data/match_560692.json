@@ -1,0 +1,86 @@
+{
+  "fixture_id": 560692,
+  "date": "2026-12-19T15:00:00Z",
+  "status": "NS",
+  "venue": null,
+  "league": {
+    "code": "PL",
+    "name": "Premier League",
+    "country": "",
+    "season": "2026"
+  },
+  "home": {
+    "id": 341,
+    "name": "Leeds United FC",
+    "tla": "LEE",
+    "logo": "https://crests.football-data.org/341.png",
+    "form": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "D"
+    ],
+    "restDays": 7,
+    "players": [],
+    "lineup_confirmed": false
+  },
+  "away": {
+    "id": 63,
+    "name": "Fulham FC",
+    "tla": "FUL",
+    "logo": "https://crests.football-data.org/63.png",
+    "form": [
+      "D",
+      "L",
+      "D",
+      "D",
+      "L"
+    ],
+    "restDays": 7,
+    "players": [],
+    "lineup_confirmed": false
+  },
+  "h2h": {
+    "w": 0,
+    "d": 5,
+    "l": 0,
+    "last5": [
+      {
+        "date": "2026-01-17",
+        "home": "Leeds United FC",
+        "away": "Fulham FC",
+        "score": "1-0",
+        "result": "W"
+      },
+      {
+        "date": "2025-09-13",
+        "home": "Fulham FC",
+        "away": "Leeds United FC",
+        "score": "1-0",
+        "result": "L"
+      },
+      {
+        "date": "2023-04-22",
+        "home": "Fulham FC",
+        "away": "Leeds United FC",
+        "score": "2-1",
+        "result": "L"
+      },
+      {
+        "date": "2022-10-23",
+        "home": "Leeds United FC",
+        "away": "Fulham FC",
+        "score": "2-3",
+        "result": "L"
+      }
+    ]
+  },
+  "weather": "clear",
+  "generated_at": "2026-12-19T01:54:55.973204+00:00",
+  "data_notes": {
+    "injuries": "PL：FPL 官方 API；其他聯賽：無免費來源",
+    "lineup": "免費方案不含陣容資料",
+    "attrs": "球員六維為預設值，待 FIFA CSV 匯入後覆蓋"
+  }
+}
