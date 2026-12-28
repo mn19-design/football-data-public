@@ -1,112 +1,15 @@
 {
-  "generated_at": "2026-12-27T02:17:00.921851+00:00",
+  "generated_at": "2026-12-28T02:41:18.559170+00:00",
   "source": "football-data.org",
   "dates": [
-    "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "competitions": [
     "WC",
     "PL",
     "CL"
   ],
-  "count": 3,
-  "fixtures": [
-    {
-      "id": 560706,
-      "date": "2026-12-27T14:00:00Z",
-      "status": "NS",
-      "status_text": "TIMED",
-      "matchday": 17,
-      "stage": "REGULAR_SEASON",
-      "group": null,
-      "venue": null,
-      "league": {
-        "code": "PL",
-        "name": "Premier League",
-        "country": "",
-        "season": "2026"
-      },
-      "home": {
-        "id": 1076,
-        "name": "Coventry City FC",
-        "tla": "COV",
-        "logo": "https://crests.football-data.org/1076.png"
-      },
-      "away": {
-        "id": 61,
-        "name": "Chelsea FC",
-        "tla": "CHE",
-        "logo": "https://crests.football-data.org/61.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": 560703,
-      "date": "2026-12-27T16:30:00Z",
-      "status": "NS",
-      "status_text": "TIMED",
-      "matchday": 17,
-      "stage": "REGULAR_SEASON",
-      "group": null,
-      "venue": null,
-      "league": {
-        "code": "PL",
-        "name": "Premier League",
-        "country": "",
-        "season": "2026"
-      },
-      "home": {
-        "id": 66,
-        "name": "Manchester United FC",
-        "tla": "MUN",
-        "logo": "https://crests.football-data.org/66.png"
-      },
-      "away": {
-        "id": 351,
-        "name": "Nottingham Forest FC",
-        "tla": "NOT",
-        "logo": "https://crests.football-data.org/351.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": 560704,
-      "date": "2026-12-27T19:00:00Z",
-      "status": "NS",
-      "status_text": "TIMED",
-      "matchday": 17,
-      "stage": "REGULAR_SEASON",
-      "group": null,
-      "venue": null,
-      "league": {
-        "code": "PL",
-        "name": "Premier League",
-        "country": "",
-        "season": "2026"
-      },
-      "home": {
-        "id": 354,
-        "name": "Crystal Palace FC",
-        "tla": "CRY",
-        "logo": "https://crests.football-data.org/354.png"
-      },
-      "away": {
-        "id": 57,
-        "name": "Arsenal FC",
-        "tla": "ARS",
-        "logo": "https://crests.football-data.org/57.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      }
-    }
-  ]
+  "count": 0,
+  "fixtures": []
 }
