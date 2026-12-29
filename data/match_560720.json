@@ -1,0 +1,93 @@
+{
+  "fixture_id": 560720,
+  "date": "2026-12-29T20:15:00Z",
+  "status": "NS",
+  "venue": null,
+  "league": {
+    "code": "PL",
+    "name": "Premier League",
+    "country": "",
+    "season": "2026"
+  },
+  "home": {
+    "id": 62,
+    "name": "Everton FC",
+    "tla": "EVE",
+    "logo": "https://crests.football-data.org/62.png",
+    "form": [
+      "L",
+      "D",
+      "L",
+      "L",
+      "L"
+    ],
+    "restDays": 3,
+    "players": [],
+    "lineup_confirmed": false
+  },
+  "away": {
+    "id": 65,
+    "name": "Manchester City FC",
+    "tla": "MCI",
+    "logo": "https://crests.football-data.org/65.png",
+    "form": [
+      "D",
+      "L",
+      "D",
+      "W",
+      "W"
+    ],
+    "restDays": 3,
+    "players": [],
+    "lineup_confirmed": false
+  },
+  "h2h": {
+    "w": 0,
+    "d": 5,
+    "l": 0,
+    "last5": [
+      {
+        "date": "2026-05-04",
+        "home": "Everton FC",
+        "away": "Manchester City FC",
+        "score": "3-3",
+        "result": "D"
+      },
+      {
+        "date": "2025-10-18",
+        "home": "Manchester City FC",
+        "away": "Everton FC",
+        "score": "2-0",
+        "result": "L"
+      },
+      {
+        "date": "2025-04-19",
+        "home": "Everton FC",
+        "away": "Manchester City FC",
+        "score": "0-2",
+        "result": "L"
+      },
+      {
+        "date": "2024-12-26",
+        "home": "Manchester City FC",
+        "away": "Everton FC",
+        "score": "1-1",
+        "result": "D"
+      },
+      {
+        "date": "2024-02-10",
+        "home": "Manchester City FC",
+        "away": "Everton FC",
+        "score": "2-0",
+        "result": "L"
+      }
+    ]
+  },
+  "weather": "clear",
+  "generated_at": "2026-12-29T04:34:08.396229+00:00",
+  "data_notes": {
+    "injuries": "PL：FPL 官方 API；其他聯賽：無免費來源",
+    "lineup": "免費方案不含陣容資料",
+    "attrs": "球員六維為預設值，待 FIFA CSV 匯入後覆蓋"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "fixture_id": 560716,
+  "date": "2026-12-29T19:30:00Z",
+  "status": "NS",
+  "venue": null,
+  "league": {
+    "code": "PL",
+    "name": "Premier League",
+    "country": "",
+    "season": "2026"
+  },
+  "home": {
+    "id": 322,
+    "name": "Hull City AFC",
+    "tla": "HUL",
+    "logo": "https://crests.football-data.org/322.png",
+    "form": [
+      "D",
+      "W",
+      "W",
+      "L",
+      "D"
+    ],
+    "restDays": 3,
+    "players": [],
+    "lineup_confirmed": false
+  },
+  "away": {
+    "id": 341,
+    "name": "Leeds United FC",
+    "tla": "LEE",
+    "logo": "https://crests.football-data.org/341.png",
+    "form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "L"
+    ],
+    "restDays": 3,
+    "players": [],
+    "lineup_confirmed": false
+  },
+  "h2h": {
+    "w": 0,
+    "d": 5,
+    "l": 0,
+    "last5": [
+      {
+        "date": "2025-01-04",
+        "home": "Hull City AFC",
+        "away": "Leeds United FC",
+        "score": "3-3",
+        "result": "D"
+      },
+      {
+        "date": "2024-08-31",
+        "home": "Leeds United FC",
+        "away": "Hull City AFC",
+        "score": "2-0",
+        "result": "L"
+      },
+      {
+        "date": "2024-04-01",
+        "home": "Leeds United FC",
+        "away": "Hull City AFC",
+        "score": "3-1",
+        "result": "L"
+      },
+      {
+        "date": "2023-09-20",
+        "home": "Hull City AFC",
+        "away": "Leeds United FC",
+        "score": "0-0",
+        "result": "D"
+      }
+    ]
+  },
+  "weather": "clear",
+  "generated_at": "2026-12-29T04:34:08.396229+00:00",
+  "data_notes": {
+    "injuries": "PL：FPL 官方 API；其他聯賽：無免費來源",
+    "lineup": "免費方案不含陣容資料",
+    "attrs": "球員六維為預設值，待 FIFA CSV 匯入後覆蓋"
+  }
+}
