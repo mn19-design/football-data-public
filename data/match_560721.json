@@ -1,0 +1,93 @@
+{
+  "fixture_id": 560721,
+  "date": "2026-12-30T19:30:00Z",
+  "status": "NS",
+  "venue": null,
+  "league": {
+    "code": "PL",
+    "name": "Premier League",
+    "country": "",
+    "season": "2026"
+  },
+  "home": {
+    "id": 354,
+    "name": "Crystal Palace FC",
+    "tla": "CRY",
+    "logo": "https://crests.football-data.org/354.png",
+    "form": [
+      "L",
+      "D",
+      "W",
+      "D",
+      "D"
+    ],
+    "restDays": 3,
+    "players": [],
+    "lineup_confirmed": false
+  },
+  "away": {
+    "id": 1044,
+    "name": "AFC Bournemouth",
+    "tla": "BOU",
+    "logo": "https://crests.football-data.org/bournemouth.png",
+    "form": [
+      "D",
+      "L",
+      "L",
+      "D",
+      "L"
+    ],
+    "restDays": 4,
+    "players": [],
+    "lineup_confirmed": false
+  },
+  "h2h": {
+    "w": 0,
+    "d": 5,
+    "l": 0,
+    "last5": [
+      {
+        "date": "2026-05-03",
+        "home": "AFC Bournemouth",
+        "away": "Crystal Palace FC",
+        "score": "3-0",
+        "result": "L"
+      },
+      {
+        "date": "2025-10-18",
+        "home": "Crystal Palace FC",
+        "away": "AFC Bournemouth",
+        "score": "3-3",
+        "result": "D"
+      },
+      {
+        "date": "2025-04-19",
+        "home": "Crystal Palace FC",
+        "away": "AFC Bournemouth",
+        "score": "0-0",
+        "result": "D"
+      },
+      {
+        "date": "2024-12-26",
+        "home": "AFC Bournemouth",
+        "away": "Crystal Palace FC",
+        "score": "0-0",
+        "result": "D"
+      },
+      {
+        "date": "2024-04-02",
+        "home": "AFC Bournemouth",
+        "away": "Crystal Palace FC",
+        "score": "1-0",
+        "result": "L"
+      }
+    ]
+  },
+  "weather": "clear",
+  "generated_at": "2026-12-30T03:15:42.179565+00:00",
+  "data_notes": {
+    "injuries": "PL：FPL 官方 API；其他聯賽：無免費來源",
+    "lineup": "免費方案不含陣容資料",
+    "attrs": "球員六維為預設值，待 FIFA CSV 匯入後覆蓋"
+  }
+}
