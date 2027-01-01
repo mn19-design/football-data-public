@@ -1,15 +1,48 @@
 {
-  "generated_at": "2026-12-31T03:26:09.316149+00:00",
+  "generated_at": "2027-01-01T03:32:05.436210+00:00",
   "source": "football-data.org",
   "dates": [
-    "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
   "competitions": [
     "WC",
     "PL",
     "CL"
   ],
-  "count": 0,
-  "fixtures": []
+  "count": 1,
+  "fixtures": [
+    {
+      "id": 560724,
+      "date": "2027-01-01T20:00:00Z",
+      "status": "NS",
+      "status_text": "TIMED",
+      "matchday": 19,
+      "stage": "REGULAR_SEASON",
+      "group": null,
+      "venue": null,
+      "league": {
+        "code": "PL",
+        "name": "Premier League",
+        "country": "",
+        "season": "2026"
+      },
+      "home": {
+        "id": 341,
+        "name": "Leeds United FC",
+        "tla": "LEE",
+        "logo": "https://crests.football-data.org/341.png"
+      },
+      "away": {
+        "id": 62,
+        "name": "Everton FC",
+        "tla": "EVE",
+        "logo": "https://crests.football-data.org/62.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    }
+  ]
 }
